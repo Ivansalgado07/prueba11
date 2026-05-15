@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Teachable Machine Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🧠 Teachable Machine Tester</h1>
+
+    <div class="panel">
+
+        <button onclick="initWebcam()">📷 Usar Webcam</button>
+        <button onclick="stopWebcam()">⛔ Detener Webcam</button>
+
+        <input type="file" id="imageUpload" accept="image/*">
+
+    </div>
+
+    <div class="container">
+        <div id="webcam-container"></div>
+        <canvas id="imageCanvas"></canvas>
+    </div>
+
+    <div id="label-container"></div>
+
+    <!-- TensorFlow + Teachable Machine -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
